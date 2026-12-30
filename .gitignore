@@ -1,0 +1,30 @@
+
+# Gradle
+.gradle/
+**/build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.kotlin/
+
+# Native build files
+.externalNativeBuild/
+.cxx/
+
+# Generated files
+captures/
+.DS_Store
+*.hprof
+*.log
+
+# Signing keys - NEVER upload
+*.jks
+*.keystore
+
+# Temporary files
+*.tmp
+
+# Firebase configuration
+**/google-services.json

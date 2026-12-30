@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#312C51</color>
+    <color name="purple_secondary">#48426D</color>
+    <color name="peach">#F0C38E</color>
+    <color name="dusty_rose">#E1A9AB</color>
+
+    <color name="cream">#F7F4EF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#312C51</color>
+    <color name="text_secondary">#777386</color>
+</resources>
